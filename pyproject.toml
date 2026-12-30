@@ -1,0 +1,30 @@
+[project]
+name = "machine-learning-studies"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "dotenv>=0.9.9",
+    "jupyter>=1.1.1",
+    "langchain-community==0.3.27",
+    "langchain-experimental==0.3.4",
+    "langchain-openai==0.3.30",
+    "langchain-tavily==0.2.11",
+    "langgraph==0.5.4",
+    "matplotlib==3.10.3",
+    "numpy>=2.6.0",
+    "pandas>=3.1.2",
+    "pyarrow>=26.0.1",
+    "setuptools>=84.2.1",
+    "snowflake-core==1.6.0",
+    "trulens-apps-langgraph==2.2.1",
+    "trulens-connectors-snowflake==2.2.1",
+    "trulens-core==2.2.1",
+    "trulens-dashboard==2.2.1",
+    "trulens-feedback",
+    "trulens-providers-openai==2.2.1",
+]
+
+[tool.uv.sources]
+trulens-feedback = { git = "https://github.com/truera/trulens.git", subdirectory = "src/feedback", rev = "josh/default_str_handler" }
